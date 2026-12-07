@@ -33,7 +33,7 @@ name = "feed"
 clap = { version = "4.6.10", features = ["derive", "env"] }
 glob = "0.3.4"
 inquire = { version = "0.9.5", default-features = false, features = ["crossterm"] }
-jiff = { version = "1.0.3", default-features = false, features = ["std"] }
+jiff = { version = "1.1.0", default-features = false, features = ["std"] }
 rss = { version = "2.1.2", default-features = false }
 scraper = "0.29.0"
 serde = { version = "1.0.229", features = ["derive"] }

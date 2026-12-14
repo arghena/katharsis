@@ -18,6 +18,9 @@ pkg-fmt = "tgz"
 [package.metadata.binstall.overrides.'cfg(target_os = "windows")']
 pkg-fmt = "zip"
 
+[package.metadata.binstall.signing]
+algorithm = "github-attestations"
+
 [lib]
 bench = false
 
